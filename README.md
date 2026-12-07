@@ -245,6 +245,7 @@ when I get bored, I do some LeetCode hard problems because regular boredom wasn'
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/MilanM002005/DSA/tree/master/0023-merge-k-sorted-lists) |
+| [0024-swap-nodes-in-pairs](https://github.com/MilanM002005/DSA/tree/master/0024-swap-nodes-in-pairs) |
 | [0061-rotate-list](https://github.com/MilanM002005/DSA/tree/master/0061-rotate-list) |
 | [0876-middle-of-the-linked-list](https://github.com/MilanM002005/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/MilanM002005/DSA/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
@@ -323,6 +324,7 @@ when I get bored, I do some LeetCode hard problems because regular boredom wasn'
 ## Recursion
 |  |
 | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/MilanM002005/DSA/tree/master/0024-swap-nodes-in-pairs) |
 | [0486-predict-the-winner](https://github.com/MilanM002005/DSA/tree/master/0486-predict-the-winner) |
 | [3483-unique-3-digit-even-numbers](https://github.com/MilanM002005/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 ## Minimax
