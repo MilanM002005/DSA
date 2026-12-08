@@ -244,6 +244,7 @@ when I get bored, I do some LeetCode hard problems because regular boredom wasn'
 | [0004-median-of-two-sorted-arrays](https://github.com/MilanM002005/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/MilanM002005/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/MilanM002005/DSA/tree/master/0053-maximum-subarray) |
+| [0190-reverse-bits](https://github.com/MilanM002005/DSA/tree/master/0190-reverse-bits) |
 ## Linked List
 |  |
 | ------- |
@@ -365,6 +366,7 @@ when I get bored, I do some LeetCode hard problems because regular boredom wasn'
 | ------- |
 | [0078-subsets](https://github.com/MilanM002005/DSA/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/MilanM002005/DSA/tree/master/0137-single-number-ii) |
+| [0190-reverse-bits](https://github.com/MilanM002005/DSA/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/MilanM002005/DSA/tree/master/0268-missing-number) |
 | [0526-beautiful-arrangement](https://github.com/MilanM002005/DSA/tree/master/0526-beautiful-arrangement) |
 | [1386-cinema-seat-allocation](https://github.com/MilanM002005/DSA/tree/master/1386-cinema-seat-allocation) |
