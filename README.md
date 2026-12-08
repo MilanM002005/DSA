@@ -84,6 +84,7 @@ when I get bored, I do some LeetCode hard problems because regular boredom wasn'
 | [0075-sort-colors](https://github.com/MilanM002005/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/MilanM002005/DSA/tree/master/0078-subsets) |
 | [0085-maximal-rectangle](https://github.com/MilanM002005/DSA/tree/master/0085-maximal-rectangle) |
+| [0137-single-number-ii](https://github.com/MilanM002005/DSA/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/MilanM002005/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0179-largest-number](https://github.com/MilanM002005/DSA/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/MilanM002005/DSA/tree/master/0217-contains-duplicate) |
@@ -363,6 +364,7 @@ when I get bored, I do some LeetCode hard problems because regular boredom wasn'
 |  |
 | ------- |
 | [0078-subsets](https://github.com/MilanM002005/DSA/tree/master/0078-subsets) |
+| [0137-single-number-ii](https://github.com/MilanM002005/DSA/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/MilanM002005/DSA/tree/master/0268-missing-number) |
 | [0526-beautiful-arrangement](https://github.com/MilanM002005/DSA/tree/master/0526-beautiful-arrangement) |
 | [1386-cinema-seat-allocation](https://github.com/MilanM002005/DSA/tree/master/1386-cinema-seat-allocation) |
