@@ -35,6 +35,7 @@ when I get bored, I do some LeetCode hard problems because regular boredom wasn'
 | [0214-shortest-palindrome](https://github.com/MilanM002005/DSA/tree/master/0214-shortest-palindrome) |
 | [0242-valid-anagram](https://github.com/MilanM002005/DSA/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/MilanM002005/DSA/tree/master/0290-word-pattern) |
+| [0301-remove-invalid-parentheses](https://github.com/MilanM002005/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0541-reverse-string-ii](https://github.com/MilanM002005/DSA/tree/master/0541-reverse-string-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/MilanM002005/DSA/tree/master/0583-delete-operation-for-two-strings) |
 | [0709-to-lower-case](https://github.com/MilanM002005/DSA/tree/master/0709-to-lower-case) |
@@ -289,6 +290,7 @@ when I get bored, I do some LeetCode hard problems because regular boredom wasn'
 | [0051-n-queens](https://github.com/MilanM002005/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/MilanM002005/DSA/tree/master/0078-subsets) |
 | [0131-palindrome-partitioning](https://github.com/MilanM002005/DSA/tree/master/0131-palindrome-partitioning) |
+| [0301-remove-invalid-parentheses](https://github.com/MilanM002005/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0494-target-sum](https://github.com/MilanM002005/DSA/tree/master/0494-target-sum) |
 | [0526-beautiful-arrangement](https://github.com/MilanM002005/DSA/tree/master/0526-beautiful-arrangement) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/MilanM002005/DSA/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -305,6 +307,7 @@ when I get bored, I do some LeetCode hard problems because regular boredom wasn'
 | ------- |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/MilanM002005/DSA/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0279-perfect-squares](https://github.com/MilanM002005/DSA/tree/master/0279-perfect-squares) |
+| [0301-remove-invalid-parentheses](https://github.com/MilanM002005/DSA/tree/master/0301-remove-invalid-parentheses) |
 | [3310-remove-methods-from-project](https://github.com/MilanM002005/DSA/tree/master/3310-remove-methods-from-project) |
 ## Graph Theory
 |  |
