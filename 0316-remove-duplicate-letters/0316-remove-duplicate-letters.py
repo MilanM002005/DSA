@@ -1,30 +1,17 @@
 class Solution:
     def removeDuplicateLetters(self, s: str) -> str:
-        if len(s) < 1:
-            return s
+        last = {c: i for i, c in enumerate(s)}
+        stack = []
+        seen = set()
 
-        sb = []
-        a1 = [0] * 26
-        a2 = [False] * 26
-
-        for i in range(len(s)):
-            a1[ord(s[i]) - ord('a')] = i
-
-        for i in range(len(s)):
-            currChar = s[i]
-            currIdx = ord(currChar) - ord('a')
-            if a2[currIdx]:
+        for i, c in enumerate(s):
+            if c in seen:
                 continue
 
-            while (
-                len(sb) > 0
-                and sb[-1] > currChar
-                and a1[ord(sb[-1]) - ord('a')] > i
-            ):
-                a2[ord(sb[-1]) - ord('a')] = False
-                sb.pop()
+            while stack and stack[-1] > c and last[stack[-1]] > i:
+                seen.remove(stack.pop())
 
-            sb.append(currChar)
-            a2[currIdx] = True
+            stack.append(c)
+            seen.add(c)
 
-        return ''.join(sb)
+        return ''.join(stack)
