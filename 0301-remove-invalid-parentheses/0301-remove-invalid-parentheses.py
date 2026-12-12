@@ -1,45 +1,32 @@
+from collections import deque
+
 class Solution:
-    def isValid(self, s):
-        cnt = 0
+    def removeInvalidParentheses(self, s: str) -> list[str]:
+        def valid(text):
+            balance = 0
+            for ch in text:
+                if ch == '(':
+                    balance += 1
+                elif ch == ')':
+                    balance -= 1
+                    if balance < 0:
+                        return False
+            return balance == 0
 
-        for ch in s:
-            if ch == '(':
-                cnt += 1
-            elif ch == ')':
-                cnt -= 1
-
-                if cnt < 0:
-                    return False
-
-        return cnt == 0
-
-    def solve(self, i, s, curr, maxLen, ans):
-        if len(curr) + (len(s) - i) < maxLen[0]:
-            return
-
-        if i == len(s):
-            if self.isValid(curr):
-                if len(curr) > maxLen[0]:
-                    maxLen[0] = len(curr)
-                    ans.clear()
-                    ans.add(curr)
-                elif len(curr) == maxLen[0]:
-                    ans.add(curr)
-
-            return
-
-        if s[i] != '(' and s[i] != ')':
-            curr += s[i]
-            self.solve(i + 1, s, curr, maxLen, ans)
-        else:
-            curr += s[i]
-            self.solve(i + 1, s, curr, maxLen, ans)
-
-            curr = curr[:-1]
-            self.solve(i + 1, s, curr, maxLen, ans)
-
-    def removeInvalidParentheses(self, s):
-        ans = set()
-        maxLen = [0]
-        self.solve(0, s, "", maxLen, ans)
-        return list(ans)
+        queue = deque([s])
+        seen = {s}
+        while queue:
+            level = list(queue)
+            answers = [text for text in level if valid(text)]
+            if answers:
+                return answers
+            for text in level:
+                queue.popleft()
+                for i, ch in enumerate(text):
+                    if ch not in '()' or (i and text[i - 1] == ch):
+                        continue
+                    candidate = text[:i] + text[i + 1:]
+                    if candidate not in seen:
+                        seen.add(candidate)
+                        queue.append(candidate)
+        return ['']
